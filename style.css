@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#homepage{
+    min-height: 100vh;
+    background-image: url(./assets/homepage-bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#PnE{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#skills{
+    display: flex;
+    justify-content: center;
+}
+
+#AMnCM{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bg{
+    max-width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background: linear-gradient(to bottom right, rgba(250, 203, 152, 0.5), rgba(190, 94, 30, 0.5)), url(./assets/background.png);
+    background-blend-mode: multiply;
+}
+
+h2{
+    color: #5a371b;
+    font-family: "Montserrat", sans-serif;
+    font-size: 3rem;
+    font-weight: 500;
+}
+h3{
+    font-family: Montserrat, sans-serif;
+    color: #56351a;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+p{
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+}
+a{
+    text-decoration: none;
+    color: rgb(114, 50, 23);
+}
+
+#homepage .container1{
+    max-width: 80vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+#homepage .container1 h1{
+    color: #4f3117;
+    font-size: 4rem;
+    font-family: "Sacramento", cursive;
+}
+#homepage .container1 h2{
+    font-size: 2.5rem;
+    font-weight: normal;
+}
+#homepage .container1 h2 span{
+    text-decoration: underline;
+}
+
+#PnE .container2{
+    max-width: 80vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+#PnE .container2 img{
+    width: 10rem;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+#PnE .container2 h3{
+    font-size: 2.5rem;
+    font-weight: normal;
+}
+#PnE .container2 h2{
+    padding-top: 5rem;
+}
+#PnE .container2 li{
+    font-size: 1.2rem;
+    line-height: 2.5rem;
+}
+
+#skills .container3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4.5rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+#skills .container3 img{
+    width: 18rem;
+    height: 10rem;
+}
+#skills .container3 .work,.hobby{
+    display: flex;
+    max-width: 60vw;
+    font-size: 1.2rem;
+    gap: 1.5rem;
+}
+#skills .container3 h3{
+    padding-bottom: 1.2rem;
+}
+
+#AMnCM .container4{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    max-width: 80vw;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 2.5rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+#AMnCM .container4 h2{
+    font-size: 2.5rem;
+    color: #56351a;
+}
+#AMnCM .container4 p{
+    text-align: center;
+}
+#AMnCM .container4 button{
+    border: none;
+    background-color: #6f431f;
+    border-radius: 0.5rem;
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    font-size: 1.3rem;
+    padding: 10px 20px 10px 20px;
+}
+footer{
+    max-width: 100%;
+    background-color: rgb(174, 103, 56);
+    display: flex;
+    flex-direction: column;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    gap: 2rem;
+}
+footer .span{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 3rem;
+}
+footer .end{
+    text-align: center;
+    color: #eaf6f6c5;
+    font-size: 0.85rem;
+    font-weight: lighter;
+}
+
+a:hover{
+    color: white;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(171, 82, 57) !important;
+    cursor: pointer;
+}
+
+
+@media (max-width: 992px){
+    p, #PnE .container2 li{
+        font-size: 1.1rem;
+    }
+    #skills .container3 img{
+        width: 17rem;
+        height: 9.444rem
+    }
+    #skills .container3 .work,.hobby{
+        max-width: 70vw;
+    }
+}
+
+@media (max-width: 768px){
+    p, #PnE .container2 li{
+        font-size: 1.05rem;
+        line-height: 1.4rem;
+    }
+    h2{
+        font-size: 2.625rem;
+    }
+    #homepage .container1 h1{
+        font-size: 3.5rem;
+    }
+    #PnE .container2 img{
+        width: 9rem;
+        height: 9rem;
+    }
+    #homepage .container1 h2, #PnE .container2 h3, #AMnCM .container4 h2{
+        font-size: 2.1875rem;
+    }
+    #AMnCM .container4 h3, #AMnCM .container4 button{
+        font-size: 1.1375rem;
+        padding: 8.75px 17.5px 8.75px 17.5px;
+    }
+    #skills .container3 img{
+        width: 16rem;
+        height: 8.888rem;
+    }
+    #skills .container3 .work,.hobby{
+        max-width: 80vw;
+    }
+}
+
+@media (max-width: 576px){
+    p, #PnE .container2 li{
+        font-size: 1rem;
+        line-height: 1.2rem;
+    }
+    #skills .container3 img{
+        width: 14rem;
+        height: 7.777rem;
+    }
+    #skills .container3 .work,.hobby{
+        max-width: 90vw;
+    }
+}
+
+@media (max-width: 475px){
+    p, #PnE .container2 li{
+        font-size: 0.95rem;
+    }
+    h2{
+        font-size: 2.25rem;
+    }
+    #homepage .container1 h1{
+        font-size: 3rem;
+    }
+    #PnE .container2 img{
+        width: 8rem;
+        height: 8rem;
+    }
+    #homepage .container1 h2, #PnE .container2 h3, #AMnCM .container4 h2{
+        font-size: 1.875rem;
+    }
+    #AMnCM .container4 h3, #AMnCM .container4 button{
+        font-size: 0.975rem;
+        padding: 8.75px 17.5px 8.75px 17.5px;
+    }
+    #skills .container3 .work,.hobby{
+        flex-direction: column;
+    }
+}
